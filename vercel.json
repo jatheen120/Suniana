@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/sb/:path*","destination":"https://lmulvhngjmltiqlurdsw.supabase.co/:path*"},{"source":"/(.*)","destination":"/index.html"}]}
